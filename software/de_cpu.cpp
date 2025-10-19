@@ -1,5 +1,5 @@
 /*
- * de_cpu.cu: CPU reference implementation of the optimization of the
+ * de_cpu.cpp: CPU reference implementation of the optimization of the
  * Hodgkin-Huxley and Circadian scientific models through Differential
  * Evolution.
  * Copyright (C) 2024-2025  Manuel de Castro <manuel@infor.uva.es>
